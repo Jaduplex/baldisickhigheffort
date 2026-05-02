@@ -1,0 +1,10 @@
+
+{
+    "params": [
+        {
+            "name": "Hide?",
+            "type": "Bool",
+            "defaultValue": true
+        }
+    ]
+}

@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/sick/" name="baldishouse" zoom="0.7">
+	<sprite antialiasing="false" scroll="0" sprite="sky" type="none" scale="9999" name="sky"/>
+	<sprite antialiasing="false" x="-1000" sprite="inside" y="-400" type="none" scale="1.5" name="bg"/>
+	<girlfriend scale="0.75" x="169" scroll="1" y="-23"/>
+	<dad x="-417" y="-68"/>
+	<boyfriend x="820" y="-51"/>
+</stage>

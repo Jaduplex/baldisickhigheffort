@@ -1,0 +1,39 @@
+{
+    "params": [
+        {
+            "name": "Shake Power",
+            "type": "Float(0, 10, 1, 10)",
+            "defaultValue": 0.02
+        },
+        {
+            "name": "Shake Duration (Steps)",
+            "type": "Float(0, 500, 1, 2)",
+            "defaultValue": 16
+        },
+        {
+            "name": "Camera",
+            "type": "DropDown('camGame', 'camHUD')",
+            "defaultValue": "camGame"
+        },
+        {
+            "name": "Tween Shake?",
+            "type": "Bool",
+            "defaultValue": false
+        },
+        {
+            "name": "Tween Duration (Steps)",
+            "type": "Float(0, 500, 1, 2)",
+            "defaultValue": 16
+        },
+        {
+            "name": "Tween Ease (ex: circ, quad, cube)",
+            "type": "DropDown('linear', 'back', 'bounce', 'circ', 'cube', 'elastic', 'expo', 'quad', 'quart', 'quint', 'sine', 'smoothStep', 'smootherStep')",
+            "defaultValue": "linear"
+        },
+        {
+            "name": "Tween Type (ex: InOut)",
+            "type": "DropDown('In', 'Out', 'InOut')",
+            "defaultValue": "In"
+        }
+    ]
+}
