@@ -1,0 +1,14 @@
+<!DOCTYPE codename-engine-character>
+<character x="50" y="175" sprite="baldisick" scale="2" antialiasing="false" camy="-200" color="#000000" holdTime="8">
+	<anim name="idle" anim="idle"/>
+	<anim name="singDOWN" anim="down" x="11" y="-31"/>
+	<anim name="singRIGHT" anim="right" x="3" y="-8"/>
+	<anim name="singLEFT" anim="left" x="84" y="-31"/>
+	<anim name="singUP" anim="up" x="75" y="30"/>
+	<anim name="singUP-alt" anim="coughup" x="151" y="203"/>
+	<anim name="singDOWN-alt" anim="coughdown" x="-14" y="83"/>
+	<anim name="singLEFT-alt" anim="coughleft" x="84" y="5"/>
+	<anim name="singRIGHT-alt" anim="coughright" x="-1" y="8"/>
+	<anim name="talk" anim="talk" loop="true"/>
+	<anim name="gag" anim="gag" x="148" y="-38"/>
+</character>
